@@ -1,8 +1,8 @@
 ## Release Rule
 dbt-tidb's version following the Semantic Versioning, which looks like `MAJOR.MINOR.PATCH`. Here are the rules for it:
-- When we change the MAJOR or MINOR: we need to create a new release branch and a corresponding tag for them
-- When we change the PATCH: we need to create a tag from the release branch
-- Now, the version of dbt-tidb will follow the dbt-core
+- When we change the MAJOR or MINOR: we need to create a new release branch and a corresponding tag
+- When we change the PATCH: we only need to create a tag from the release branch
+- Now, the version of dbt-tidb will follow the dbt-core's version
 
 
 ## Release Step
