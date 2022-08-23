@@ -20,7 +20,7 @@ dbt-tidb's version following the Semantic Versioning, which looks like `MAJOR.MI
 6. Publish a Github release
    * Create a new tag from the release branch on the release page
    * Write release note which is the same as the changelog
-   * Attach the tar.gz and wheel package that are download from PyPI to the release page
+   * Attach the tar.gz and wheel package that are download from the PyPI in the release page
 
 
 
