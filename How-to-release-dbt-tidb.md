@@ -15,7 +15,7 @@ dbt-tidb's version following the Semantic Versioning, which looks like `MAJOR.MI
    * Delete the dist folder to avoid the file left by your last release
    * Generate the tar.gz and wheel package by the command `python setup.py sdist bdist_wheel`
    * Download twine by `pip install twine`
-   * [Optional] Release to test PyPI by `python -m twine upload --repository-url https://test.pypi.org/legacy/ dist/*` (need to register first) 
+   * [Optional] Release to test PyPI by `twine upload dist/*` (need to register first) 
    * Release to PyPI by `python -m twine upload dist/*` (you may need to enter your username and password)
 6. Publish a Github release
    * Create a new tag from the release branch on the release page
