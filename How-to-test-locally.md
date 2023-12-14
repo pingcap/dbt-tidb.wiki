@@ -1,6 +1,6 @@
 Assume you want to verify the compatibility of dbt-tidb v1.6.4 and dbt-core 1.6.4. Here is the step-by-step tutorial:
 
-# (Recommend) 1. Using virtual environments (venv)
+# 1. Using virtual environments (venv)
 
 ```
 cd dbt-tidb
